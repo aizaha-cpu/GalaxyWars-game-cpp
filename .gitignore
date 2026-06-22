@@ -1,0 +1,27 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+x64/
+Debug/
+Release/
+*.exe
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+
+# Precompiled headers
+*.ipch
+
+# Log files
+*.log
+
+# Temporary files
+*.TMP
+*.tmp
