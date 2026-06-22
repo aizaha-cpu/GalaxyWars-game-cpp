@@ -73,6 +73,4 @@ This project uses **SFML 3** for graphics, audio, and window management. The req
 
 ---
 
-## 👤 Author
 
-**24i0840** — Computer Science Assignment (CSA)
